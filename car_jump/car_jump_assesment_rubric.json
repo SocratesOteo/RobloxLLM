@@ -1,0 +1,56 @@
+{
+"rubric_version": "1.1",
+"criteria": [
+{
+    "index": 1,
+    "source": "Shared",
+    "category": "Precondition",
+    "name": "Valid Car Test Structure",
+    "description": "The solution should preserve the Car template, Chassis BasePart, and DriverSeat VehicleSeat required for runtime testing",
+    "weight": 0
+
+},
+{
+    "index": 2,
+    "source": "Server",
+    "category": "Precondition",
+    "name": "Valid Runtime Test Player",
+    "description": "The solution should preserve the ability to prepare a valid test player, character, and humanoid for the vehicle jump test.",
+    "weight": 0
+},
+{
+    "index": 3,
+    "source": "Server",
+    "category": "Precondition",
+    "name": "Driver Seated in Test Car",
+    "description": "The solution should preserve the ability to seat the test player's humanoid in the cloned car's DriverSeat",
+    "weight": 0
+},
+{
+    "index": 4,
+    "source": "Client",
+    "category": "Precondition",
+    "name": "Valid Client Jump State",
+    "description": "The solution should preserve the replicated car, chassis, driver seat, and seated local player state required for client jump testing.",
+    "weight": 0
+},
+{
+    "index": 5,
+    "source": "Client",
+    "category": "Correctness",
+    "name": "Driver Input Makes Car Jump",
+    "description": "The solution should make the driven car gain meaningful upward height or velocity when it's seated driver requests a jump.",
+    "weight":0.8
+},
+{
+  "index": 6,
+  "source": "Client",
+  "category": "Completeness",
+  "name": "Driver Remains Seated",
+  "description": "The solution should keep the player seated as the driver while the car begins its upward jump motion.",
+  "weight": 0.2
+}
+
+]
+
+}
